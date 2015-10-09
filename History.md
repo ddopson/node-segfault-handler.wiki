@@ -1,4 +1,5 @@
 ### 1.0.0
+Moved to semantic versioning
 Windows support added no change to the *nix interface 
 
 ### 0.2.5
